@@ -1,0 +1,31 @@
+{
+  "name": "matrix-web-2",
+  "version": "1.0.0",
+  "description": "Portable Always-On AI Agent Core for modern websites",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "autonomous",
+    "nextjs",
+    "vercel-ai-sdk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ai": "^3.0.0",
+    "@ai-sdk/openai": "^0.0.0",
+    "@ai-sdk/anthropic": "^0.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0"
+  }
+}
